@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Studios — ядро для серверов Minecraft и свои инди-игры</title>
+<meta name="description" content="Sunrise Studios: плагин Extended Manager для Paper, Purpur, Bukkit и Spigot — вход, наказания, чат, миры, NPC, Discord и перезапуск в одном JAR, Java API для аддонов. Второе направление студии — собственные инди-игры.">
+<meta name="theme-color" content="#131211">
+<meta property="og:title" content="Sunrise Studios">
+<meta property="og:description" content="Ядро для серверов Minecraft в одном JAR и собственные инди-игры студии.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23191817'/%3E%3Cg%20fill='none'%20stroke='%23f0a44e'%20stroke-width='2'%20stroke-linecap='round'%3E%3Cpath%20d='M6%2023h20'/%3E%3Cpath%20d='M10%2023a6%206%200%200%201%2012%200'/%3E%3Cpath%20d='M16%207v3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">К основному содержимому</a>
+
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Sunrise Studios, на главную">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>
+      <span class="brand-name">Sunrise Studios</span>
+    </a>
+
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="#product">Продукт</a>
+      <a href="#core">Возможности</a>
+      <a href="#api">Разработчикам</a>
+      <a href="#releases">Релизы</a>
+      <a href="#community">Сообщество</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="link-quiet" href="https://github.com/Cooking9314/extendedmanager-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn btn-primary btn-sm" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
+    </div>
+
+    <details class="menu">
+      <summary aria-label="Меню разделов">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      </summary>
+      <div class="menu-panel">
+        <a href="#product">Продукт</a>
+        <a href="#core">Возможности</a>
+        <a href="#api">Разработчикам</a>
+        <a href="#releases">Релизы</a>
+        <a href="#community">Сообщество</a>
+        <a href="https://github.com/Cooking9314/extendedmanager-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Студия · Minecraft-инструменты и инди-игры</p>
+        <h1>Ядро для серверов Minecraft и игры, которые мы делаем сами</h1>
+        <p class="lead">
+          Sunrise Studios — небольшая команда. Наш плагин Extended Manager собирает вход,
+          наказания, чат, миры, NPC, Discord и перезапуск в один JAR вместо десятка плагинов.
+          Настройки в YAML применяются без перезагрузки сервера, а аддонам открыт Java API.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://cooking9314.github.io/extendedmanager-web/">
+            Открыть Extended Manager
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://cooking9314.github.io/extendedmanager-web/docs.html">Документация</a>
+        </div>
+        <p class="hero-meta">
+          <span class="mono">0.15.1</span> · 23 ноября 2026 · <span class="mono">Paper · Purpur · Bukkit · Spigot</span>
+        </p>
+      </div>
+
+      <figure class="console">
+        <div class="console-bar">
+          <span class="mono">server · Paper 26.3</span>
+          <span class="mono">05:00</span>
+        </div>
+
+        <svg class="scene" viewBox="0 0 640 200" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Рассвет над блочным горизонтом">
+          <defs>
+            <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#221c1b"/>
+              <stop offset=".42" stop-color="#4b2c23"/>
+              <stop offset=".72" stop-color="#9d5330"/>
+              <stop offset=".88" stop-color="#d98a45"/>
+              <stop offset="1" stop-color="#f3b968"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="200" fill="url(#dawn)"/>
+          <g fill="#f4eee8" opacity=".45">
+            <rect x="72" y="28" width="2" height="2"/><rect x="188" y="52" width="2" height="2"/>
+            <rect x="324" y="24" width="2" height="2"/><rect x="520" y="44" width="2" height="2"/>
+            <rect x="596" y="20" width="2" height="2"/>
+          </g>
+          <circle cx="444" cy="150" r="30" fill="#ffd7a0"/>
+          <path fill="#3a2620" d="M0 200 V168 H40 V160 H80 V168 H120 V168 H160 V160 H200 V152 H240 V152 H280 V152 H320 V144 H360 V152 H400 V160 H440 V152 H480 V152 H520 V144 H560 V152 H600 V152 H640 V200 Z"/>
+          <path fill="#17140f" d="M0 200 V184 H40 V176 H80 V168 H120 V172 H160 V180 H200 V188 H240 V180 H280 V172 H320 V172 H360 V172 H400 V180 H440 V188 H480 V180 H520 V188 H560 V188 H600 V180 H640 V200 Z"/>
+          <g fill="#17140f">
+            <rect x="126" y="160" width="4" height="12"/><rect x="118" y="148" width="20" height="12"/>
+            <rect x="526" y="176" width="4" height="12"/><rect x="518" y="164" width="20" height="12"/>
+          </g>
+        </svg>
+
+        <div class="console-lines mono">
+          <p><span class="ts">04:59:12</span><span class="lv-warn">Перезапуск через 60 секунд</span></p>
+          <p><span class="ts">04:59:42</span><span>Игроки предупреждены · <span class="hi">3</span> на сервере</span></p>
+          <p><span class="ts">05:00:00</span><span>Миры сохранены за <span class="hi">47</span> мс</span></p>
+          <p><span class="ts">05:00:01</span><span><span class="hi">Steve</span> отключён · сервер перезапускается</span></p>
+          <p><span class="ts">05:00:24</span><span>Extended Manager <span class="hi">0.15.1</span> · модулей включено <span class="hi">5</span></span></p>
+          <p><span class="ts">05:00:26</span><span class="lv-ok">Готово · сервер принимает игроков</span></p>
+        </div>
+
+        <figcaption class="console-foot">
+          <span class="mono">/em restart 05:00</span>
+          <span class="mono">расписание · ежедневно</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Продукт студии в цифрах">
+    <div class="container stats-row">
+      <div class="stat">
+        <span class="stat-label">Актуальная версия</span>
+        <b class="stat-num mono">0.15.1</b>
+        <span class="stat-note">23 ноября 2026</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Релизов в истории</span>
+        <b class="stat-num mono">44</b>
+        <span class="stat-note">с 17 октября 2026</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Команд</span>
+        <b class="stat-num mono">62</b>
+        <span class="stat-note">в одном JAR</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Модулей</span>
+        <b class="stat-num mono">5</b>
+        <span class="stat-note">каждый своим ключом</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="product">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>Продукты</p>
+          <h2>Два направления студии</h2>
+          <p>Серверные инструменты уже в работе у администраторов, свои игры — в разработке</p>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="card card-wide">
+          <div class="card-head">
+            <h3>Extended Manager</h3>
+            <span class="mono meta">0.15.1 · Minecraft 26.2 / 26.3</span>
+          </div>
+          <p>
+            Один JAR вместо десятка плагинов: вход и регистрация, наказания, чат и рассылка,
+            мульти-миры, NPC, Discord-бот и перезапуск по расписанию. Каждая возможность
+            настраивается своим файлом и отключается одним ключом.
+          </p>
+          <ul class="keys" aria-label="Модули плагина">
+            <li class="mono">security</li>
+            <li class="mono">chat</li>
+            <li class="mono">motd</li>
+            <li class="mono">npc</li>
+            <li class="mono">discord</li>
+          </ul>
+          <div class="card-links">
+            <a class="link-quiet" href="https://cooking9314.github.io/extendedmanager-web/">Сайт плагина<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="link-quiet" href="https://cooking9314.github.io/extendedmanager-web/updates.html">История релизов<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </article>
+
+        <article class="card card-narrow">
+          <div class="card-head">
+            <h3>Инди-игры</h3>
+            <span class="mono meta">в разработке</span>
+          </div>
+          <p>
+            Второе направление студии — собственные игры. Названий и дат пока не публикуем:
+            показываем проект, когда есть что показать, а не когда хочется анонса.
+          </p>
+          <div class="card-links">
+            <a class="link-quiet" href="#community">Следить за анонсами<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="core">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>Возможности</p>
+          <h2>Что внутри одного JAR</h2>
+          <p>Модуль выключен по умолчанию и включается одним ключом, а правки вступают в силу без перезапуска сервера</p>
+        </div>
+        <a class="link-quiet" href="https://cooking9314.github.io/extendedmanager-web/docs.html">Открыть документацию<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="core-grid">
+        <ul class="features">
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <div><h3>Вход и регистрация</h3><p>Пароли только как Argon2id-хеши и скрыты из логов. Лимбо с капчей на карте, кросс-серверные сессии для HUB</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>
+            <div><h3>Наказания</h3><p>Баны, мьюты, гаги и предупреждения со списками, областью действия и историей. Защита аккаунтов банит за мультиаккаунт</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <div><h3>Чат и рассылка</h3><p>Локальный и глобальный чат, анти-спам, форматы MiniMessage. У каждого сообщения рассылки свои заголовок, подвал и звук</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></svg>
+            <div><h3>Миры, спавны и /hub</h3><p>Мульти-миры с выбором типа, точки спавна и переходы между серверами сети. BungeeCord и Waterfall из коробки, для Velocity свой адаптер</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            <div><h3>Оформление и NPC</h3><p>Головы и скины игроков в текстах, спрайты игры, разметка в наковальне и книге, NPC с диалогами, MOTD с иконкой</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.9 1 6.7 2.7L21 8"/><path d="M21 3v5h-5"/></svg>
+            <div><h3>Перезапуск и Discord</h3><p>Остановка по расписанию и командой <span class="mono">/em restart</span>: отсчёт, кики, сохранение миров. Бот пишет статус сервера и вход игроков в канал</p></div>
+          </li>
+        </ul>
+
+        <div class="panel">
+          <div class="panel-bar">
+            <span class="mono">modules.yml</span>
+            <span class="mono">5 модулей</span>
+          </div>
+          <pre class="code mono"><code><span class="t-com"># каждый модуль выключен по умолчанию</span>
+<span class="t-key">modules</span><span class="t-punc">:</span>
+  <span class="t-key">security</span><span class="t-punc">:</span> <span class="t-true">true</span>
+  <span class="t-key">chat</span><span class="t-punc">:</span> <span class="t-true">true</span>
+  <span class="t-key">motd</span><span class="t-punc">:</span> <span class="t-true">true</span>
+  <span class="t-key">npc</span><span class="t-punc">:</span> <span class="t-false">false</span>
+  <span class="t-key">discord</span><span class="t-punc">:</span> <span class="t-true">true</span>
+
+<span class="t-com"># правки применяются без перезапуска</span>
+<span class="t-key">reload</span><span class="t-punc">:</span> <span class="t-num">47</span> <span class="t-com"># мс на прошлой сборке</span></code></pre>
+          <p class="panel-note">Плагин работает и без сторонних плагинов: каждая интеграция включается, только если плагин-партнёр установлен</p>
+        </div>
+      </div>
+
+      <div class="integrations">
+        <h3>Мягкие интеграции</h3>
+        <ul class="keys">
+          <li class="mono">PlaceholderAPI</li><li class="mono">LuckPerms</li>
+          <li class="mono">Simple Voice Chat</li><li class="mono">Plasmo Voice</li>
+          <li class="mono">BlueMap</li><li class="mono">SkinsRestorer</li>
+          <li class="mono">TAB</li><li class="mono">WorldGuard</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="api">
+    <div class="container">
+      <div class="api-grid">
+        <div class="api-copy">
+          <p class="kicker"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>Разработчикам</p>
+          <h2>Java API для аддонов</h2>
+          <p>
+            Пакет <span class="mono">ru.extendedmanager.api</span> открыт сторонним плагинам с версии 0.15.1.
+            Каждый метод ведёт тот же менеджер плагина, что и одноимённая команда, поэтому база,
+            чат и причины кика остаются целыми.
+          </p>
+          <ul class="facts">
+            <li><b class="mono">14</b><span>сервисов: наказания, чат, статусы, инвентари, playtime</span></li>
+            <li><b class="mono">12</b><span>событий: бан, мьют, варн, AFK, freeze и перезапуск</span></li>
+            <li><b class="mono">%em_*%</b><span>свои плейсхолдеры и команды, регистрация аддоном</span></li>
+          </ul>
+          <a class="link-quiet" href="https://cooking9314.github.io/extendedmanager-web/docs.html#doc-api">Документация по API<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="panel">
+          <div class="panel-bar">
+            <span class="mono">AddonListener.java</span>
+            <span class="mono">depend: [ExtendedManager]</span>
+          </div>
+          <pre class="code mono"><code><span class="t-type">ExtendedManagerApi</span> api <span class="t-punc">=</span> <span class="t-type">ExtendedManagerApi</span><span class="t-punc">.</span><span class="t-fn">get</span><span class="t-punc">();</span>
+
+<span class="t-ann">@EventHandler</span>
+<span class="t-key">public void</span> <span class="t-fn">onBan</span><span class="t-punc">(</span><span class="t-type">PlayerBanEvent</span> event<span class="t-punc">) {</span>
+    <span class="t-fn">getLogger</span><span class="t-punc">().</span><span class="t-fn">info</span><span class="t-punc">(</span><span class="t-str">"Забанен: "</span> <span class="t-punc">+</span> event<span class="t-punc">.</span><span class="t-fn">name</span><span class="t-punc">());</span>
+<span class="t-punc">}</span>
+
+api<span class="t-punc">.</span><span class="t-fn">placeholders</span><span class="t-punc">().</span><span class="t-fn">register</span><span class="t-punc">(</span><span class="t-key">this</span><span class="t-punc">,</span> <span class="t-str">"status"</span><span class="t-punc">, (</span>p<span class="t-punc">,</span> arg<span class="t-punc">) -&gt;</span>
+    api<span class="t-punc">.</span><span class="t-fn">statuses</span><span class="t-punc">().</span><span class="t-fn">isVanished</span><span class="t-punc">(</span>p<span class="t-punc">) ?</span> <span class="t-str">"hidden"</span> <span class="t-punc">:</span> <span class="t-str">"online"</span>
+<span class="t-punc">);</span></code></pre>
+          <p class="panel-note">Хеши паролей, поток консоли и правка конфигов слою API не отдаются</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="releases">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>Релизы</p>
+          <h2>Как росло ядро</h2>
+          <p>Три точки из истории плагина: первый JAR, пересборка ядра и слой для аддонов</p>
+        </div>
+        <a class="link-quiet" href="https://cooking9314.github.io/extendedmanager-web/updates.html">Все 44 релиза<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+
+      <ol class="timeline">
+        <li class="is-current">
+          <div class="release-head">
+            <span class="release-version mono">0.15.1</span>
+            <span class="release-name">Addon API</span>
+            <time class="mono" datetime="2026-11-23">23 ноября 2026</time>
+          </div>
+          <p>Java API для аддонов: четырнадцать сервисов, двенадцать событий и свои плейсхолдеры с командами</p>
+        </li>
+        <li>
+          <div class="release-head">
+            <span class="release-version mono">0.10.0</span>
+            <span class="release-name">Global FIX</span>
+            <time class="mono" datetime="2026-10-26">26 октября 2026</time>
+          </div>
+          <p>Ядро пересобрано целиком: лимбо, капча, спавн, кросс-серверные сессии и плейсхолдеры без PlaceholderAPI</p>
+        </li>
+        <li>
+          <div class="release-head">
+            <span class="release-version mono">0.1.0</span>
+            <span class="release-name">Старт разработки</span>
+            <time class="mono" datetime="2026-10-17">17 октября 2026</time>
+          </div>
+          <p>Первое ядро для Paper: загрузка и выключение, диспетчер команд, права и модульная структура</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="container">
+      <div class="community">
+        <div class="community-copy">
+          <p class="kicker"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>Сообщество</p>
+          <h2>Discord студии</h2>
+          <p>
+            Поддержка по настройке плагина, анонсы свежих сборок и обсуждение идей.
+            Заходите с вопросами о модулях, прокси или API и делитесь своими сборками серверов.
+          </p>
+          <div class="community-actions">
+            <a class="btn btn-primary" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">
+              Присоединиться
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+            <a class="invite mono" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">discord.gg/3KHgzWhAN9</a>
+          </div>
+        </div>
+
+        <ul class="channels" aria-label="Каналы сервера Discord">
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+            <div><span class="mono channel-name"># анонсы-релизов</span><p>Выход новых версий, патчи 26.2 и 26.3, заметки к сборкам</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.4-2.8 4"/><path d="M12 17.4h.01"/></svg>
+            <div><span class="mono channel-name"># помощь-и-настройка</span><p>Вопросы по YAML-конфигам, Velocity, базам данных и правам</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+            <div><span class="mono channel-name"># идеи-и-аддоны</span><p>Предложения по новым модулям и обсуждение Java API</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 6v3"/></svg>
+        <div>
+          <p class="brand-name">Sunrise Studios</p>
+          <p class="footer-tag">Серверные инструменты и инди-игры</p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Ссылки студии">
+        <a href="https://cooking9314.github.io/extendedmanager-web/">Extended Manager</a>
+        <a href="https://cooking9314.github.io/extendedmanager-web/docs.html">Документация</a>
+        <a href="https://github.com/Cooking9314/extendedmanager-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="#top">Наверх</a>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <p>© Sunrise Studios, 2026</p>
+      <p>Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
