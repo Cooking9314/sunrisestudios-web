@@ -9,11 +9,12 @@
 <meta property="og:title" content="Sunrise Studios">
 <meta property="og:description" content="Sunrise Studios — студия разработки цифровых продуктов и инструментов.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23000000'/%3E%3Cg%20fill='none'%20stroke='%23ffffff'%20stroke-width='2'%20stroke-linecap='round'%3E%3Cpath%20d='M5%2023h22'/%3E%3Cpath%20d='M10%2023a6%206%200%200%201%2012%200'/%3E%3Cpath%20d='M16%206v3'/%3E%3Cpath%20d='M9%209l2%202'/%3E%3Cpath%20d='M23%209l-2%202'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="assets/logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="index.css">
+<script src="app.js" defer></script>
 </head>
 <body>
 
@@ -21,14 +22,15 @@
 
 <header class="header">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="Sunrise Studios, на главную">
-      <img class="brand-logo" src="/assets/aistudio/qwen_image_1788421320179.jpg_a1013a2c.png" alt="Логотип Sunrise Studios" width="32" height="32">
+    <a class="brand" href="index.html" aria-label="Sunrise Studios, на главную">
+      <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="32" height="32">
       <span class="brand-name">Sunrise Studios</span>
     </a>
 
-    <nav class="nav" aria-label="Разделы сайта">
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="is-active" href="index.html" aria-current="page">Главная</a>
+      <a href="registry.html">Реестр продуктов</a>
       <a href="#about">О студии</a>
-      <a href="#product">Продукты</a>
       <a href="#community">Сообщество</a>
     </nav>
 
@@ -37,20 +39,60 @@
       <a class="btn btn-primary btn-sm" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
     </div>
 
-    <details class="menu">
-      <summary aria-label="Меню разделов">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
-      </summary>
-      <div class="menu-panel">
-        <a href="#about">О студии</a>
-        <a href="#product">Продукты</a>
-        <a href="#community">Сообщество</a>
-        <a href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
-      </div>
-    </details>
+    <button class="menu-btn" type="button" data-sidebar-open aria-label="Открыть меню" aria-controls="mobile-sidebar" aria-expanded="false">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
   </div>
 </header>
+
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+<aside class="mobile-sidebar" id="mobile-sidebar" aria-label="Боковое меню" aria-hidden="true">
+  <div class="sidebar-head">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="28" height="28">
+      <span class="brand-name">Sunrise Studios</span>
+    </a>
+    <button class="sidebar-close" type="button" data-sidebar-close aria-label="Закрыть меню">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="Навигация в боковом меню">
+    <div>
+      <p class="sidebar-group-title">Разделы</p>
+      <div class="sidebar-list">
+        <a class="sidebar-link is-active" href="index.html" aria-current="page">Главная</a>
+        <a class="sidebar-link" href="registry.html">Реестр продуктов</a>
+        <a class="sidebar-link" href="#about">О студии</a>
+        <a class="sidebar-link" href="#community">Сообщество</a>
+      </div>
+    </div>
+    <div>
+      <p class="sidebar-group-title">Документы</p>
+      <div class="sidebar-list">
+        <a class="sidebar-link" href="terms.html">
+          <span>Пользовательское соглашение</span>
+          <span class="soon-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            скоро
+          </span>
+        </a>
+        <a class="sidebar-link" href="privacy.html">
+          <span>Политика конфиденциальности</span>
+          <span class="soon-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            скоро
+          </span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="sidebar-foot">
+    <a class="btn btn-primary" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord сервер</a>
+    <a class="btn btn-ghost" href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube канал</a>
+  </div>
+</aside>
 
 <main id="main">
 
@@ -64,8 +106,8 @@
           простую архитектуру, стабильность и удобство в повседневной работе.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#product">
-            Продукты студии
+          <a class="btn btn-primary" href="registry.html">
+            Реестр продуктов
             <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <a class="btn btn-ghost" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
@@ -91,40 +133,6 @@
         <span class="pillar-label mono">03 · Открытость</span>
         <b class="pillar-title">Прямой контакт</b>
         <span class="pillar-note">Обсуждение идей в Discord и публикации на YouTube-канале студии</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="product">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="kicker">
-            <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19h20"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 5v4"/><path d="m6.5 8.5 2.2 2.2"/><path d="m17.5 8.5-2.2 2.2"/></svg>
-            Продукты
-          </p>
-          <h2>Продукты студии</h2>
-          <p>Актуальные проекты, над которыми работает команда Sunrise Studios</p>
-        </div>
-      </div>
-
-      <div class="product-grid">
-        <article class="card">
-          <div class="card-head">
-            <h3>Extended Manager</h3>
-            <span class="mono meta">продукт студии</span>
-          </div>
-          <p>
-            Флагманский программный продукт Sunrise Studios. Подробная информация,
-            документация и список обновлений доступны на официальном сайте проекта.
-          </p>
-          <div class="card-links">
-            <a class="btn btn-primary btn-sm" href="https://cooking9314.github.io/extendedmanager-web/" target="_blank" rel="noopener noreferrer">
-              Перейти на сайт
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-            </a>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -183,22 +191,57 @@
 
 <footer class="footer">
   <div class="container">
-    <div class="footer-inner">
+    <div class="footer-grid">
       <div class="footer-brand">
-        <img class="brand-logo" src="/assets/aistudio/qwen_image_1788421320179.jpg_a1013a2c.png" alt="Логотип Sunrise Studios" width="32" height="32">
+        <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="32" height="32">
         <div>
           <p class="brand-name">Sunrise Studios</p>
           <p class="footer-tag">Студия разработки</p>
         </div>
       </div>
-      <nav class="footer-links" aria-label="Ссылки студии">
-        <a href="#about">О студии</a>
-        <a href="#product">Продукты</a>
-        <a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="#top">Наверх</a>
-      </nav>
+
+      <div class="footer-col">
+        <h3>Разделы</h3>
+        <ul>
+          <li><a class="is-active" href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="registry.html">Реестр продуктов</a></li>
+          <li><a href="#community">Сообщество</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Документы</h3>
+        <ul>
+          <li>
+            <a href="terms.html">
+              <span>Пользовательское соглашение</span>
+              <span class="soon-pill">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                скоро
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="privacy.html">
+              <span>Политика конфиденциальности</span>
+              <span class="soon-pill">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                скоро
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Площадки</h3>
+        <ul>
+          <li><a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
     </div>
+
     <div class="footer-legal">
       <p>© Sunrise Studios, 2026</p>
     </div>

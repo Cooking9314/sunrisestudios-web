@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Реестр продуктов — Sunrise Studios</title>
+<meta name="description" content="Реестр продуктов Sunrise Studios: наименование, статус, действующая EULA, номер редакции, дата вступления в силу и статус поддержки.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Реестр продуктов — Sunrise Studios">
+<meta property="og:description" content="Официальный реестр продуктов и лицензий EULA студии Sunrise Studios.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="index.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">К основному содержимому</a>
+
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Sunrise Studios, на главную">
+      <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="32" height="32">
+      <span class="brand-name">Sunrise Studios</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a class="is-active" href="registry.html" aria-current="page">Реестр продуктов</a>
+      <a href="index.html#about">О студии</a>
+      <a href="index.html#community">Сообщество</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="link-quiet" href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a class="btn btn-primary btn-sm" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a>
+    </div>
+
+    <button class="menu-btn" type="button" data-sidebar-open aria-label="Открыть меню" aria-controls="mobile-sidebar" aria-expanded="false">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+<aside class="mobile-sidebar" id="mobile-sidebar" aria-label="Боковое меню" aria-hidden="true">
+  <div class="sidebar-head">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="28" height="28">
+      <span class="brand-name">Sunrise Studios</span>
+    </a>
+    <button class="sidebar-close" type="button" data-sidebar-close aria-label="Закрыть меню">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="Навигация в боковом меню">
+    <div>
+      <p class="sidebar-group-title">Разделы</p>
+      <div class="sidebar-list">
+        <a class="sidebar-link" href="index.html">Главная</a>
+        <a class="sidebar-link is-active" href="registry.html" aria-current="page">Реестр продуктов</a>
+        <a class="sidebar-link" href="index.html#about">О студии</a>
+        <a class="sidebar-link" href="index.html#community">Сообщество</a>
+      </div>
+    </div>
+    <div>
+      <p class="sidebar-group-title">Документы</p>
+      <div class="sidebar-list">
+        <a class="sidebar-link" href="terms.html">
+          <span>Пользовательское соглашение</span>
+          <span class="soon-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            скоро
+          </span>
+        </a>
+        <a class="sidebar-link" href="privacy.html">
+          <span>Политика конфиденциальности</span>
+          <span class="soon-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            скоро
+          </span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="sidebar-foot">
+    <a class="btn btn-primary" href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord сервер</a>
+    <a class="btn btn-ghost" href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube канал</a>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="page-section">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Путь">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <span>Реестр продуктов</span>
+      </nav>
+
+      <div class="section-head">
+        <div>
+          <p class="kicker">
+            <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19h20"/><path d="M7 19a5 5 0 0 1 10 0"/><path d="M12 5v4"/><path d="m6.5 8.5 2.2 2.2"/><path d="m17.5 8.5-2.2 2.2"/></svg>
+            Реестр
+          </p>
+          <h1>Реестр продуктов</h1>
+          <p>Официальный перечень продуктов Sunrise Studios, сведений об их статусе и действующих лицензионных соглашениях (EULA)</p>
+        </div>
+      </div>
+
+      <div class="registry-wrap">
+        <table class="registry-table">
+          <thead>
+            <tr>
+              <th scope="col">Наименование продукта</th>
+              <th scope="col">Статус</th>
+              <th scope="col">Действующая EULA</th>
+              <th scope="col">Редакция EULA</th>
+              <th scope="col">Дата вступления в силу</th>
+              <th scope="col">Распространение и поддержка</th>
+            </tr>
+          </thead>
+          <tbody id="registry-body">
+            <tr>
+              <td data-label="Наименование продукта">
+                <span class="registry-name">Extended Manager</span>
+              </td>
+              <td data-label="Статус">
+                <span class="status-tag status-closed">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                  <span>Закрытый проект</span>
+                </span>
+              </td>
+              <td data-label="Действующая EULA">
+                <span class="status-tag status-noaccess">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6.5 6.5 11 11"/></svg>
+                  <span>EULA: Нет доступа</span>
+                </span>
+              </td>
+              <td data-label="Редакция EULA">
+                <span class="status-tag status-noaccess">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6.5 6.5 11 11"/></svg>
+                  <span>Нет доступа</span>
+                </span>
+              </td>
+              <td data-label="Дата вступления в силу">
+                <time class="mono" datetime="2026-10-17">17 октября 2026 г.</time>
+              </td>
+              <td data-label="Распространение и поддержка">
+                <span class="registry-muted">Отметки нет</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="status-legend" aria-label="Описание статусов проектов">
+        <div class="status-legend-card">
+          <span class="status-tag status-open">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.4-2"/></svg>
+            <span>Открытый проект</span>
+          </span>
+          <p>Открытый проект — общедоступный проект.</p>
+        </div>
+        <div class="status-legend-card">
+          <span class="status-tag status-closed">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <span>Закрытый проект</span>
+          </span>
+          <p>Закрытый проект — доступен только внутри Sunrise Studios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="brand-logo" src="assets/logo.png" alt="Логотип Sunrise Studios" width="32" height="32">
+        <div>
+          <p class="brand-name">Sunrise Studios</p>
+          <p class="footer-tag">Студия разработки</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Разделы</h3>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a class="is-active" href="registry.html" aria-current="page">Реестр продуктов</a></li>
+          <li><a href="index.html#community">Сообщество</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Документы</h3>
+        <ul>
+          <li>
+            <a href="terms.html">
+              <span>Пользовательское соглашение</span>
+              <span class="soon-pill">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                скоро
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="privacy.html">
+              <span>Политика конфиденциальности</span>
+              <span class="soon-pill">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                скоро
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Площадки</h3>
+        <ul>
+          <li><a href="https://discord.gg/3KHgzWhAN9" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.youtube.com/@sunrisestudios-ru" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <p>© Sunrise Studios, 2026</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
